@@ -12,6 +12,7 @@ import DocumentationPage from "./pages/DocumentationPage";
 import FinancesPage from "./pages/FinancesPage";
 import GeneratedPortalPage from "./pages/GeneratedPortalPage";
 import LandingPage from "./pages/LandingPage";
+import LandingPageV2 from "./pages/LandingPageV2";
 import LoginPage from "./pages/LoginPage";
 import MarketResearchPage from "./pages/MarketResearchPage";
 import MessagesPage from "./pages/MessagesPage";
@@ -47,6 +48,12 @@ export const routes: RouteConfig[] = [
     name: "Landing",
     path: "/",
     element: <LandingPage />,
+    public: true,
+  },
+  {
+    name: "Landing V2",
+    path: "/v2",
+    element: <LandingPageV2 />,
     public: true,
   },
   {
